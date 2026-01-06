@@ -1,0 +1,8 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="API/API.vcxproj" Id="7c266075-3759-4cb6-bf38-99d25d30d233" />
+  <Project Path="MathCore/MathCore.vcxproj" Id="759f9534-f214-4415-a755-4f43ca70abe2" />
+</Solution>
